@@ -8,15 +8,15 @@
 - Alonso Álvarez  
 
 ## **Tareas**:  
-Issue #2 asignado a Alonso  
-Issue #3 asignado a Diego  
-Issue #4 asignado a Gaspar  
-Issue #5 asignado a María  
-Issue #6 asignado a Sofía  
-Issue #7 ir completándolo todos los integrantes  
+Issue [#2](https://github.com/Arquisoft/dede_es5a/issues/2#issue-1126159707) asignado a Alonso  
+Issue [#3](https://github.com/Arquisoft/dede_es5a/issues/3#issue-1126165800) asignado a Diego  
+Issue [#4](https://github.com/Arquisoft/dede_es5a/issues/4#issue-1126168907) asignado a Gaspar  
+Issue [#5](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) asignado a María  
+Issue [#6](https://github.com/Arquisoft/dede_es5a/issues/6#issue-1126175717) asignado a Sofía  
+Issue [#7](https://github.com/Arquisoft/dede_es5a/issues/7#issue-1126178806) ir completándolo todos los integrantes  
 
 ## **Tareas anteriores**:  
-Issue #1 completado  
+Issue [#1](https://github.com/Arquisoft/dede_es5a/issues/1#issue-1122967769) completado  
 
 ## **Decisiones tomadas**:  
 - Configuramos el tablero del proyecto para ir organizando el espacio de trabajo.  
