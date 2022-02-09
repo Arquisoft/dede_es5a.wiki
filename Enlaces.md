@@ -1,4 +1,4 @@
-# Enlaces interesantes:bulb:
+# Páginas interesantes:bulb:
 
 :book: [Arquitectura de Software](https://arquisoft.github.io/)
 
