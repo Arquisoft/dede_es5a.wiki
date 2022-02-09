@@ -1,0 +1,15 @@
+# Enlaces interesantes:bulb:
+
+:book: [Arquitectura de Software](https://arquisoft.github.io/)
+
+## GitHub
+:tv: [Sobre las herramientas: issues, labels y kanbas](https://www.youtube.com/watch?v=J3QUbmNk3Es)  
+:book: [Ejemplo de labels](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
+
+## Markdown
+:book: [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+
+## Gitflow
+:book: [Cómo se trabaja con el flujo de trabajo Gitflow y ejemplos](https://leanpub.com/git-flow/read)
+
+
