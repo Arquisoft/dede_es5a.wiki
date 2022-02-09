@@ -4,7 +4,8 @@
 
 ## GitHub
 :tv: [Sobre las herramientas: issues, labels y kanbas](https://www.youtube.com/watch?v=J3QUbmNk3Es)  
-:book: [Ejemplo de labels](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
+:book: [Ejemplo de labels](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)  
+:tv: [Cómo realizar un pull request](https://www.youtube.com/watch?v=ZmrP2G9FSzw) (A partir del minuto 8:19)
 
 ## Markdown
 :book: [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
