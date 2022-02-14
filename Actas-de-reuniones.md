@@ -34,17 +34,17 @@ Issue [#1](https://github.com/Arquisoft/dede_es5a/issues/1#issue-1122967769) com
 - Alonso Álvarez  
 
 ## **Tareas**:  
-Issue [#14](https://github.com/Arquisoft/dede_es5a/issues/4#issue-1126168907) asignado a Diego
-Issue [#7](https://github.com/Arquisoft/dede_es5a/issues/7#issue-1126178806) ir completándolo todos los integrantes
-Seguir haciendo la documentación.
+Issue [#14](https://github.com/Arquisoft/dede_es5a/issues/4#issue-1126168907) asignado a Diego  
+Issue [#7](https://github.com/Arquisoft/dede_es5a/issues/7#issue-1126178806) ir completándolo todos los integrantes  
+Seguir haciendo la documentación.  
 
 ## **Tareas anteriores**:  
 Issue [#2](https://github.com/Arquisoft/dede_es5a/issues/2#issue-1126159707) completado  
-Issue [#3](https://github.com/Arquisoft/dede_es5a/issues/3#issue-1126165800) completado
-Issue [#4](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) completado
-Issue [#5](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) completado 
-Issue [#6](https://github.com/Arquisoft/dede_es5a/issues/6#issue-1126175717) completado 
-Issue [#9](https://github.com/Arquisoft/dede_es5a/issues/9#issue-1128897643) completado 
+Issue [#3](https://github.com/Arquisoft/dede_es5a/issues/3#issue-1126165800) completado  
+Issue [#4](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) completado  
+Issue [#5](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) completado  
+Issue [#6](https://github.com/Arquisoft/dede_es5a/issues/6#issue-1126175717) completado  
+Issue [#9](https://github.com/Arquisoft/dede_es5a/issues/9#issue-1128897643) completado  
 
 ## **Decisiones tomadas**:  
 - Asociar solo issues al tablero para que quedara más limpio y claro.
