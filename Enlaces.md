@@ -1,6 +1,7 @@
 # Páginas interesantes:bulb:
 
 :book: [Arquitectura de Software](https://arquisoft.github.io/)
+:book: [Arquitectura MERN](https://www.mongodb.com/mern-stack)
 
 ## GitHub
 :tv: [Sobre las herramientas: issues, labels y kanbas](https://www.youtube.com/watch?v=J3QUbmNk3Es)  
