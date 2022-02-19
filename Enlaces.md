@@ -14,4 +14,7 @@
 ## Gitflow
 :book: [Cómo se trabaja con el flujo de trabajo Gitflow y ejemplos](https://leanpub.com/git-flow/read)
 
+## Ejemplo tienda online usando MERN (son 5 horas, pero puede estar bien)
+:tv: [Video tienda online](https://www.youtube.com/watch?v=CfSmyl6JdjA)
+
 
