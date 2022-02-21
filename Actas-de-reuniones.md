@@ -67,7 +67,7 @@ Issue [#9](https://github.com/Arquisoft/dede_es5a/issues/9#issue-1128897643) com
 - Alonso Álvarez  
 
 ## **Tareas**:  
-Creación de issues de las contribuciones para la primera entrega. Formato "Contribuciones primera entrega <Nombre>".
+Creación de issues de las contribuciones para la primera entrega. Formato "Contribuciones primera entrega <Nombre>".  
 Intentar crear cada uno un diagrama de secuencia para incluir en la documentación sobre las siguientes funcionalidades usando PlantUML
  - Añadir al carrito (Sofía)
  - Eliminar del carrito (Gaspar)
