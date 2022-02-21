@@ -8,10 +8,10 @@
 - Alonso Álvarez  
 
 ## **Tareas**:  
-Issue [#2](https://github.com/Arquisoft/dede_es5a/issues/2#issue-1126159707) asignado a Alonso  
-Issue [#3](https://github.com/Arquisoft/dede_es5a/issues/3#issue-1126165800) asignado a Diego  
-Issue [#4](https://github.com/Arquisoft/dede_es5a/issues/4#issue-1126168907) asignado a Gaspar  
-Issue [#5](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) asignado a María  
+Issue [#2](https://github.com/Arquisoft/dede_es5a/issues/2#issue-1126159707) asignado a Alonso    
+Issue [#3](https://github.com/Arquisoft/dede_es5a/issues/3#issue-1126165800) asignado a Diego   
+Issue [#4](https://github.com/Arquisoft/dede_es5a/issues/4#issue-1126168907) asignado a Gaspar   
+Issue [#5](https://github.com/Arquisoft/dede_es5a/issues/5#issue-1126170819) asignado a María   
 Issue [#6](https://github.com/Arquisoft/dede_es5a/issues/6#issue-1126175717) asignado a Sofía  
 Issue [#7](https://github.com/Arquisoft/dede_es5a/issues/7#issue-1126178806) ir completándolo todos los integrantes  
 
@@ -77,15 +77,16 @@ Intentar crear cada uno un diagrama de secuencia para incluir en la documentaci�
 
 ## **Tareas anteriores**:  
 Issue [#14](https://github.com/Arquisoft/dede_es5a/issues/14#issue-1132783739) completado  
-Issue [#19](https://github.com/Arquisoft/dede_es5a/issues/19#issue-1137489945) completado 
-Issue [#25](https://github.com/Arquisoft/dede_es5a/issues/25#issue-1137829656) completado 
-Issue [#28](https://github.com/Arquisoft/dede_es5a/issues/28#issue-1140335344) completado 
-Issue [#31](https://github.com/Arquisoft/dede_es5a/issues/31#issue-1145023825) completado 
-Issue [#11](https://github.com/Arquisoft/dede_es5a/issues/11#issue-1129658015) completado 
-Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) completado 
+Issue [#19](https://github.com/Arquisoft/dede_es5a/issues/19#issue-1137489945) completado  
+Issue [#25](https://github.com/Arquisoft/dede_es5a/issues/25#issue-1137829656) completado  
+Issue [#28](https://github.com/Arquisoft/dede_es5a/issues/28#issue-1140335344) completado  
+Issue [#31](https://github.com/Arquisoft/dede_es5a/issues/31#issue-1145023825) completado  
+Issue [#11](https://github.com/Arquisoft/dede_es5a/issues/11#issue-1129658015) completado  
+Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) completado  
 
 ## **Decisiones tomadas**:  
 - Creación de un foro de discusión en el apartado de Discussions para registro de decisiones arquitectónicas.
 - Mantenimiento cada dos semanas de la documentación, con el objetivo de tenerla actualizada con el proyecto.
 - Tener una versión final de la documentación para la primera entrega, que no se podrá modificar más allá del miercoles.
 - Creación de una nueva label "Contribution".
+- El producto principal de la tienda serán los calcetines.
