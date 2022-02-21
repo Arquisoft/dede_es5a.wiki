@@ -20,3 +20,6 @@
 ## Arc42
 :book: [Documentación](https://docs.arc42.org/home/)
 
+## PlantUML para diagramas de secuencia (Runtime views)
+📄 [PlantUML](https://plantuml.com/es/sequence-diagram)
+
