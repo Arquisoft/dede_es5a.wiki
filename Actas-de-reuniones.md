@@ -77,12 +77,12 @@ Intentar crear cada uno un diagrama de secuencia para incluir en la documentaci�
 
 ## **Tareas anteriores**:  
 Issue [#14](https://github.com/Arquisoft/dede_es5a/issues/14#issue-1132783739) completado  
-Issue [#19](https://github.com/Arquisoft/dede_es5a/issues/19#issue-1137489945) completado
-Issue [#25](https://github.com/Arquisoft/dede_es5a/issues/25#issue-1137829656) completado
-Issue [#28](https://github.com/Arquisoft/dede_es5a/issues/28#issue-1140335344) completado
-Issue [#31](https://github.com/Arquisoft/dede_es5a/issues/31#issue-1145023825) completado
-Issue [#11](https://github.com/Arquisoft/dede_es5a/issues/11#issue-1129658015) completado
-Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) completado
+Issue [#19](https://github.com/Arquisoft/dede_es5a/issues/19#issue-1137489945) completado 
+Issue [#25](https://github.com/Arquisoft/dede_es5a/issues/25#issue-1137829656) completado 
+Issue [#28](https://github.com/Arquisoft/dede_es5a/issues/28#issue-1140335344) completado 
+Issue [#31](https://github.com/Arquisoft/dede_es5a/issues/31#issue-1145023825) completado 
+Issue [#11](https://github.com/Arquisoft/dede_es5a/issues/11#issue-1129658015) completado 
+Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) completado 
 
 ## **Decisiones tomadas**:  
 - Creación de un foro de discusión en el apartado de Discussions para registro de decisiones arquitectónicas.
