@@ -56,3 +56,36 @@ Issue [#9](https://github.com/Arquisoft/dede_es5a/issues/9#issue-1128897643) com
 - Se han creado labels de distintas prioridades que creemos que nos van a ser útil.
 - Se abre una discusión para hablar sobre el tipo de productos que va a tener la aplicación.
 - Decidimos escribir la documentación en inglés para que sea más accesible a más personas.
+
+# **Fecha**: (21/02/2022)  
+
+## **Participantes**:   
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:  
+Creación de issues de las contribuciones para la primera entrega. Formato "Contribuciones primera entrega <Nombre>".
+Intentar crear cada uno un diagrama de secuencia para incluir en la documentación sobre las siguientes funcionalidades usando PlantUML
+ - Añadir al carrito (Sofía)
+ - Eliminar del carrito (Gaspar)
+ - Generar un pedido (Alonso)
+ - Visualizar pedidos (Diego)
+ - Inicio sesión/Registro (Maria)
+
+## **Tareas anteriores**:  
+Issue [#14](https://github.com/Arquisoft/dede_es5a/issues/14#issue-1132783739) completado  
+Issue [#19](https://github.com/Arquisoft/dede_es5a/issues/19#issue-1137489945) completado
+Issue [#25](https://github.com/Arquisoft/dede_es5a/issues/25#issue-1137829656) completado
+Issue [#28](https://github.com/Arquisoft/dede_es5a/issues/28#issue-1140335344) completado
+Issue [#31](https://github.com/Arquisoft/dede_es5a/issues/31#issue-1145023825) completado
+Issue [#11](https://github.com/Arquisoft/dede_es5a/issues/11#issue-1129658015) completado
+Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) completado
+
+## **Decisiones tomadas**:  
+- Creación de un foro de discusión en el apartado de Discussions para registro de decisiones arquitectónicas.
+- Mantenimiento cada dos semanas de la documentación, con el objetivo de tenerla actualizada con el proyecto.
+- Tener una versión final de la documentación para la primera entrega, que no se podrá modificar más allá del miercoles.
+- Creación de una nueva label "Contribution".
