@@ -50,9 +50,9 @@ Issue [#9](https://github.com/Arquisoft/dede_es5a/issues/9#issue-1128897643) com
 - Asociar solo issues al tablero para que quedara más limpio y claro.
 - Para hacer el merge es necesario tener la aprobación de uno de los miembros del equipo y el que hace el pull request es el autor.
 - Consideramos que podemos usar la herramienta de GitHub (Discussions) para discutir sobre diversos temas del proyecto.
-- Repartimos entre backend y frontend:
-  backend: Alonso, Diego, Sofía
-  frontend: Gaspar, María, Sofía
+- Repartimos entre backend y frontend:  
+  backend: Alonso, Diego, Sofía  
+  frontend: Gaspar, María, Sofía  
 - Se han creado labels de distintas prioridades que creemos que nos van a ser útil.
 - Se abre una discusión para hablar sobre el tipo de productos que va a tener la aplicación.
 - Decidimos escribir la documentación en inglés para que sea más accesible a más personas.
