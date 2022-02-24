@@ -1,1 +1,11 @@
-Welcome to the dede_es5a wiki!
+# Welcome to the dede_es5a wiki! 
+En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisiones tomadas en cada reunión. También es interesante acudir al aparatado **Discussions** donde discutimos información relativa al proyecto y también tomamos algunas decisiones. Asimismo, este último apartado nos permite hacer preguntas sobre problemas generales.
+
+Integrantes:
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+
