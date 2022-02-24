@@ -1,4 +1,4 @@
-# Welcome to the dede_es5a wiki! 
+# Bienvenido a la wiki del grupo 5a de ASW
 En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisiones tomadas en cada reunión. También es interesante acudir al aparatado **Discussions** donde discutimos información relativa al proyecto y también tomamos algunas decisiones. Asimismo, este último apartado nos permite hacer preguntas sobre problemas generales.
 
 Integrantes:
