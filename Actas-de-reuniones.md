@@ -131,4 +131,6 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - El usuario tiene que registrarse para comprar  
 - Cada miembro del equipo debe obtener un POD de SOLID (https://signup.pod.inrupt.com/)  
 - El usuario tendrá: nombre de usuario, contraseña y un enlace a su POD  
-- El producto tendrá: nombre, descripción, precio, marca, talla, tipo y color  
+- El producto tendrá: nombre, descripción, precio, marca, talla, tipo, color y stock
+- El pedido tendrá: número, fecha de llegada, fecha de confirmación, fecha de entrega, precio total y lista de productos  
+- El carrito tendrá: una lista de productos
