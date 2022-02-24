@@ -121,7 +121,14 @@ Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) c
 - El modelo de dominio cuanto antes
 
 ## **Tareas anteriores**:    
-A realizar
+Issue [#40](https://github.com/Arquisoft/dede_es5a/issues/40#issue-1146030166) completado  
+Issue [#42](https://github.com/Arquisoft/dede_es5a/issues/42#issue-1146074094) completado  
+Issue [#49](https://github.com/Arquisoft/dede_es5a/issues/49#issue-1147530719) completado  
+Issue [#51](https://github.com/Arquisoft/dede_es5a/issues/51#issue-1148058716) completado  
+Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) completado 
 
 ## **Decisiones tomadas**:  
-A realizar
+- El usuario tiene que registrarse para comprar  
+- Cada miembro del equipo debe obtener un POD de SOLID (https://signup.pod.inrupt.com/)  
+- El usuario tendrá: nombre de usuario, contraseña y un enlace a su POD  
+- El producto tendrá: nombre, descripción, precio, marca, talla, tipo y color  
