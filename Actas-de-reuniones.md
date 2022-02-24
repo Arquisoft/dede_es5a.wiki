@@ -91,7 +91,7 @@ Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) c
 - Creación de una nueva label "Contribution".
 - El producto principal de la tienda serán los calcetines.
 
-# **Fecha**: (24/02/2022)  
+# **Fecha**: (24/02/2022) Clase  
 
 ## **Participantes**:   
 - Gaspar Pisa  
