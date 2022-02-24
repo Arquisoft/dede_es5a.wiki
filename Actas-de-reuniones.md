@@ -90,3 +90,18 @@ Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) c
 - Tener una versión final de la documentación para la primera entrega, que no se podrá modificar más allá del miercoles.
 - Creación de una nueva label "Contribution".
 - El producto principal de la tienda serán los calcetines.
+
+# **Fecha**: (24/02/2022)  
+
+## **Participantes**:   
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:  
+
+## **Tareas anteriores**:    
+
+## **Decisiones tomadas**:  
