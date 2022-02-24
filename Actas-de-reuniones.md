@@ -101,7 +101,27 @@ Issue [#24](https://github.com/Arquisoft/dede_es5a/issues/24#issue-1137776878) c
 - Alonso Álvarez  
 
 ## **Tareas**:  
+### Correcciones de la documentación
+**Arquitecture constraints**
+- GitHub es más bien una restrincción técnica, como restrincciones de la organización estarían el límite de tiempo, la falta de conocimiento...
+
+**Business context**
+- En ella, están las acciones que pueden hacer los stakeholders
+- Shopping cart formaría parte de la bd
+- Solid comportará más bien como una bd
+- Faltarían los servicios de mensajería(Shipping)
+
+**Runtime View**
+- Debería reflejar lo que haya en bussiness context y technical context.
+- También el evento de envío.
+- Restapi es una interfaz que interacciona con la bd
+- La BD nunca devuelven nada
+
+### Continuación de la documentación
+- El modelo de dominio cuanto antes
 
 ## **Tareas anteriores**:    
+A realizar
 
 ## **Decisiones tomadas**:  
+A realizar
