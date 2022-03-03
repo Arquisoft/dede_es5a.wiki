@@ -23,3 +23,6 @@
 ## PlantUML para diagramas de secuencia (Runtime views)
 📄 [PlantUML](https://plantuml.com/es/sequence-diagram)
 
+## Integración de mongoDB junto con Typescript
+📦 [Backend](https://www.mongodb.com/compatibility/using-typescript-with-mongodb-tutorial)
+
