@@ -24,5 +24,5 @@
 📄 [PlantUML](https://plantuml.com/es/sequence-diagram)
 
 ## Integración de mongoDB junto con Typescript
-📦 [Backend](https://www.mongodb.com/compatibility/using-typescript-with-mongodb-tutorial)
+📦 [Backend](https://www.mongodb.com/compatibility/using-typescript-with-mongodb-tutorial) Contiene un ejemplo de implementación para un CRUD básico que me parece adecuado para la app!! :))
 
