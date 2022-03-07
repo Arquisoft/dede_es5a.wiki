@@ -151,6 +151,8 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Issue [#72](https://github.com/Arquisoft/dede_es5a/issues/72)
 - Issue [#73](https://github.com/Arquisoft/dede_es5a/issues/73)
 - Issue [#74](https://github.com/Arquisoft/dede_es5a/issues/74)
+- Issue [#75](https://github.com/Arquisoft/dede_es5a/issues/75)
+- Issue [#76](https://github.com/Arquisoft/dede_es5a/issues/76)
 
 
 ## **Tareas anteriores**:    
@@ -164,3 +166,4 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Añadir pie de página con enlaces a documentación y proyecto.
 - Interfaz de usuario utilizando MUI.
 - Incluir en el producto un campo talla y para cada talla un stock.
+- Añadir rol de usuario en modelo de dominio.
