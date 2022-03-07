@@ -134,3 +134,33 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - El producto tendrá: nombre, descripción, precio, marca, talla, tipo, color y stock
 - El pedido tendrá: número, fecha de llegada, fecha de confirmación, fecha de entrega, precio total y lista de productos  
 - El carrito tendrá: una lista de productos
+
+# **Fecha**: (07/03/2022)
+
+## **Participantes**:   
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:
+- Issue [#69](https://github.com/Arquisoft/dede_es5a/issues/69)
+- Issue [#70](https://github.com/Arquisoft/dede_es5a/issues/70)
+- Issue [#71](https://github.com/Arquisoft/dede_es5a/issues/71)
+- Issue [#72](https://github.com/Arquisoft/dede_es5a/issues/72)
+- Issue [#73](https://github.com/Arquisoft/dede_es5a/issues/73)
+- Issue [#74](https://github.com/Arquisoft/dede_es5a/issues/74)
+
+
+## **Tareas anteriores**:    
+- Issue [#56](https://github.com/Arquisoft/dede_es5a/issues/56) completado
+- Issue [#57](https://github.com/Arquisoft/dede_es5a/issues/57) completado  
+- Issue [#61](https://github.com/Arquisoft/dede_es5a/issues/61) completado
+- Issue [#66](https://github.com/Arquisoft/dede_es5a/issues/66) completado 
+
+## **Decisiones tomadas**:  
+- Implementar el carrito en sesión en vez de en BBDD.
+- Añadir pie de página con enlaces a documentación y proyecto.
+- Interfaz de usuario utilizando MUI.
+- Incluir en el producto un campo talla y para cada talla un stock.
