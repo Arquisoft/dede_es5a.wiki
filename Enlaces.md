@@ -26,3 +26,5 @@
 ## Integración de mongoDB junto con Typescript
 📦 [Backend](https://www.mongodb.com/compatibility/using-typescript-with-mongodb-tutorial) Contiene un ejemplo de implementación para un CRUD básico que me parece adecuado para la app!! :))
 
+## Node Best Practices
+📄 [Best Pratices](https://github.com/goldbergyoni/nodebestpractices)
