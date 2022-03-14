@@ -167,3 +167,33 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Interfaz de usuario utilizando MUI.
 - Incluir en el producto un campo talla y para cada talla un stock.
 - Añadir rol de administrador en modelo de dominio.
+
+# **Fecha**: (14/03/2022)
+
+## **Participantes**:   
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:
+- Issue [#90](https://github.com/Arquisoft/dede_es5a/issues/90)
+- Issue [#86](https://github.com/Arquisoft/dede_es5a/issues/86)
+- Issue [#85](https://github.com/Arquisoft/dede_es5a/issues/85)
+- Issue [#84](https://github.com/Arquisoft/dede_es5a/issues/84)
+- Issue [#82](https://github.com/Arquisoft/dede_es5a/issues/82)
+- Issue [#76](https://github.com/Arquisoft/dede_es5a/issues/76)
+- Issue [#74](https://github.com/Arquisoft/dede_es5a/issues/74)
+
+## **Tareas anteriores**:    
+- Issue [#69](https://github.com/Arquisoft/dede_es5a/issues/69) completado
+- Issue [#72](https://github.com/Arquisoft/dede_es5a/issues/72) completado
+- Issue [#75](https://github.com/Arquisoft/dede_es5a/issues/75) completado
+- Issue [#71](https://github.com/Arquisoft/dede_es5a/issues/71) completado
+- Issue [#70](https://github.com/Arquisoft/dede_es5a/issues/70) completado
+- Issue [#73](https://github.com/Arquisoft/dede_es5a/issues/73) completado
+
+## **Decisiones tomadas**:  
+- Buscar información para conectar la aplicación con los pods SOLID de los usuarios.
+- Elegimos usar Heroku para desplegar la aplicación.
