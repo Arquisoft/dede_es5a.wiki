@@ -197,3 +197,30 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 ## **Decisiones tomadas**:  
 - Buscar información para conectar la aplicación con los pods SOLID de los usuarios.
 - Elegimos usar Heroku para desplegar la aplicación.
+
+# **Fecha**: (22/03/2022)
+
+## **Participantes**:   
+- Gaspar Pisa  
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:
+- Issue [#76](https://github.com/Arquisoft/dede_es5a/issues/76) Asignada a María, investigar si hay que hacer el login con la cuenta de SOLID
+- Issue [#82](https://github.com/Arquisoft/dede_es5a/issues/82) Asignada a Diego
+- Issue [#84](https://github.com/Arquisoft/dede_es5a/issues/84) Asignada a Gaspar
+- Issue [#86](https://github.com/Arquisoft/dede_es5a/issues/86) Asignada a Sofía
+- Issue [#98](https://github.com/Arquisoft/dede_es5a/issues/98) Asignada a Diego, falta por revisar la parte de Webapp por los miembros del Frontend
+- Issue [#99](https://github.com/Arquisoft/dede_es5a/issues/99) Asignada a Gaspar, Alonso, María
+- Issue [#104](https://github.com/Arquisoft/dede_es5a/issues/104) Asignada a Alonso
+- Issue [#105](https://github.com/Arquisoft/dede_es5a/issues/105) Asignada a Sofía
+
+## **Tareas anteriores**:
+- Issue [#101](https://github.com/Arquisoft/dede_es5a/issues/101) completado
+- Issue [#103](https://github.com/Arquisoft/dede_es5a/issues/103) completado
+
+## **Decisiones tomadas**:  
+- Investigar en las pruebas
+- Intentar acabar la parte obligatoria para la tercera entrega.
