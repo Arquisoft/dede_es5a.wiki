@@ -15,6 +15,8 @@ Integrantes:
 * [Tercera reunión (21/02/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-21022022)
 * [Cuarta reunión (24/02/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-24022022)
 * [Quinta reunión (07/03/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-07032022)
+* [Sexta reunión (14/03/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-14032022)
+* [Séptima reunión (22/03/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-22032022)
 
 ### Enlaces
 * [Páginas interesantes](https://github.com/Arquisoft/dede_es5a/wiki/Enlaces)
