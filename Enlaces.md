@@ -30,4 +30,5 @@
 📄 [Best Pratices](https://github.com/goldbergyoni/nodebestpractices)
 
 ## Repo del año pasado para ver ejemplos de SOLID
-📄 (https://github.com/Arquisoft/viade_en2a)
+📄 (https://github.com/Arquisoft/viade_en2a)  
+📄 [Librería de SOLID](https://github.com/solid/solid-auth-client)
