@@ -3,4 +3,5 @@ A continuación adjunto bloques de datos de pruea disponibles en la base de dato
 -  [products.txt](https://github.com/Arquisoft/dede_es5a/files/8226063/products.txt) 🧦 
 -  [users.txt](https://github.com/Arquisoft/dede_es5a/files/8226317/users.txt) 🧑‍🦱 
 -  [orders.txt](https://github.com/Arquisoft/dede_es5a/files/8226358/orders.txt) 📦 
-
+-  [centrosDistribucion.txt](https://github.com/Arquisoft/dede_es5a/files/8357569/centrosDistribucion.txt) 🏭 
+ 
