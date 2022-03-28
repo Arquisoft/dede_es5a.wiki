@@ -239,6 +239,9 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Issue [#84](https://github.com/Arquisoft/dede_es5a/issues/84) Asignada a Gaspar
 - Issue [#106](https://github.com/Arquisoft/dede_es5a/issues/106) Asignado a Diego, terminado pero solo falta por comprobar algunos errores que impiden el despliegue y comproar que funciona correctamente
 - Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Alonso
+- Issue [#114](https://github.com/Arquisoft/dede_es5a/issues/114) Asignada a Alonso
+- Issue [#115](https://github.com/Arquisoft/dede_es5a/issues/115) Asignada a Diego
+- Issue [#116](https://github.com/Arquisoft/dede_es5a/issues/116) Asignada a María
 
 ## **Tareas anteriores**:
 - Issue [#98](https://github.com/Arquisoft/dede_es5a/issues/98) completado
@@ -250,3 +253,6 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Terminar el proceso de generación de un pedido en su totalidad
 - Completar la conexión con SOLID y utilizarla en el proceso de generar el pedido
 - Conseguir desplegar en algún lugar la aplicación heroku o azure
+- El inicio y registro de sesión será a través de Solid
+- Los pedidos se asociarán a un determinado webId que corresponderá al usuario que inicia sesión, de este modo no se guardará ningún dato personal en la base de datos.
+- La entidad Usuarios del modelo de dominio tendrá los datos del webID y rol. 
