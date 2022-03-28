@@ -224,3 +224,29 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 ## **Decisiones tomadas**:  
 - Investigar en las pruebas
 - Intentar acabar la parte obligatoria para la tercera entrega.
+
+# **Fecha**: (28/03/2022)
+
+## **Participantes**:   
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:
+- Issue [#76](https://github.com/Arquisoft/dede_es5a/issues/76) Asignada a María, falta revisar el pull request [#113](https://github.com/Arquisoft/dede_es5a/pull/113)
+- Issue [#82](https://github.com/Arquisoft/dede_es5a/issues/82) Asignada a Diego, terminado pero falta por actualizar la documentación con ciertos aspectos de implementación
+- Issue [#84](https://github.com/Arquisoft/dede_es5a/issues/84) Asignada a Gaspar
+- Issue [#106](https://github.com/Arquisoft/dede_es5a/issues/106) Asignado a Diego, terminado pero solo falta por comprobar algunos errores que impiden el despliegue y comproar que funciona correctamente
+- Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Alonso
+
+## **Tareas anteriores**:
+- Issue [#98](https://github.com/Arquisoft/dede_es5a/issues/98) completado
+- Issue [#104](https://github.com/Arquisoft/dede_es5a/issues/104) completado
+- Issue [#86](https://github.com/Arquisoft/dede_es5a/issues/86) completado
+
+## **Decisiones tomadas**:  
+- Comenzar con las pruebas
+- Terminar el proceso de generación de un pedido en su totalidad
+- Completar la conexión con SOLID y utilizarla en el proceso de generar el pedido
+- Conseguir desplegar en algún lugar la aplicación heroku o azure
