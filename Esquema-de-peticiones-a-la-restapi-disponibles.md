@@ -15,7 +15,7 @@
 - DELETE: */products/delete/id* - Borra el producto de id en cuestión 
 
 ### Users
-- GET: */users* - Lista de ussuarios completa
+- GET: */users* - Lista de usuarios completa
 - GET: */users/id* - Usuario cuyo id es el pasado en la url
 - POST: */users/add* - Añade el usuario pasado en el cuerpo
 - PUT: */users/update/id*  Actualiza el usuario cuyo id se pasa
