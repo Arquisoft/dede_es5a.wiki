@@ -256,3 +256,36 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - El inicio y registro de sesión será a través de Solid
 - Los pedidos se asociarán a un determinado webId que corresponderá al usuario que inicia sesión, de este modo no se guardará ningún dato personal en la base de datos.
 - La entidad Usuarios del modelo de dominio tendrá los datos del webID y rol. 
+
+# **Fecha**: (04/04/2022)
+
+## **Participantes**:   
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+
+## **Tareas**:
+- Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Alonso
+- Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/108)
+- Issue [#119](https://github.com/Arquisoft/dede_es5a/issues/119) 
+- Issue [#125](https://github.com/Arquisoft/dede_es5a/issues/125) Asignada a Diego
+- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a Sofía
+- Issue [#132](https://github.com/Arquisoft/dede_es5a/issues/132) Ir completándola todos los integrantes
+- Apartado de frontend presentación asignado a María, Sofía y Gaspar
+- Apartado de backend presentación asignado a Diego y Alonso
+- Apartado de pruebas presentación asignado a Sofía y Alonso
+- Apartado de despliegue presentación asignado a Diego y Gaspar
+- Apartado de trabajo futuro presentación asignado Diego 
+
+## **Tareas anteriores**:
+- Issue [#76](https://github.com/Arquisoft/dede_es5a/issues/76) completado
+- Issue [#82](https://github.com/Arquisoft/dede_es5a/issues/82) completado
+- Issue [#84](https://github.com/Arquisoft/dede_es5a/issues/84) completado
+- Issue [#106](https://github.com/Arquisoft/dede_es5a/issues/106) completado
+- Issue [#114](https://github.com/Arquisoft/dede_es5a/issues/114) completado
+- Issue [#115](https://github.com/Arquisoft/dede_es5a/issues/115) completado
+- Issue [#116](https://github.com/Arquisoft/dede_es5a/issues/116) completado
+
+## **Decisiones tomadas**:  
+- El despliegue se va a hacer con heroku y azure
