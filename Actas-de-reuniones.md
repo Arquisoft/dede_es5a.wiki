@@ -267,7 +267,7 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 
 ## **Tareas**:
 - Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Alonso
-- Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Gaspar y Sofía
+- Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/109) Asignada a Gaspar y Sofía
 - Issue [#119](https://github.com/Arquisoft/dede_es5a/issues/119) Asignada a María
 - Issue [#125](https://github.com/Arquisoft/dede_es5a/issues/125) Asignada a Diego
 - Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a Sofía
