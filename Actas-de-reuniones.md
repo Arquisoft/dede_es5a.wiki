@@ -264,6 +264,7 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - María Urrutia  
 - Diego González  
 - Alonso Álvarez  
+- Gaspar Pisa
 
 ## **Tareas**:
 - Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) Asignada a Alonso
