@@ -289,4 +289,29 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Issue [#116](https://github.com/Arquisoft/dede_es5a/issues/116) completado
 
 ## **Decisiones tomadas**:  
-- El despliegue se va a hacer con heroku y azure
+- El despliegue se va a hacer con heroku y azure  
+
+# **Fecha**: (12/04/2022)
+
+## **Participantes**:   
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+- Gaspar Pisa
+
+## **Tareas**:
+- Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/109) Asignada a Gaspar y Sofía
+- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a Sofía
+- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a 
+- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a 
+
+## **Tareas anteriores**:
+- Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) completado
+- Issue [#119](https://github.com/Arquisoft/dede_es5a/issues/119) completado
+- Issue [#125](https://github.com/Arquisoft/dede_es5a/issues/125) completado
+- Issue [#132](https://github.com/Arquisoft/dede_es5a/issues/132) completado
+- Presentación hecha
+
+## **Decisiones tomadas**:  
+- El 
