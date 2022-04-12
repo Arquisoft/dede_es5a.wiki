@@ -303,8 +303,12 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 ## **Tareas**:
 - Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/109) Asignada a Gaspar y Sofía
 - Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a Sofía
-- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a 
-- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a 
+- Issue [#154](https://github.com/Arquisoft/dede_es5a/issues/154) Asignada a Diego
+- Issue [#155](https://github.com/Arquisoft/dede_es5a/issues/155) Asignada a Sofía
+- Issue [#156](https://github.com/Arquisoft/dede_es5a/issues/156) Asignada a Sofía
+- Issue [#157](https://github.com/Arquisoft/dede_es5a/issues/157) Asignada a Alonso
+- Issue [#158](https://github.com/Arquisoft/dede_es5a/issues/158) Asignada a Sofía
+- Issue [#159](https://github.com/Arquisoft/dede_es5a/issues/159) Asignada a Alonso
 
 ## **Tareas anteriores**:
 - Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) completado
@@ -314,4 +318,4 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Presentación hecha
 
 ## **Decisiones tomadas**:  
-- El 
+- Crear un formato de estilo de la página que pase unas pruebas de accesibilidad
