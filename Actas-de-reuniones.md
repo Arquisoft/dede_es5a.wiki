@@ -309,6 +309,7 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Issue [#157](https://github.com/Arquisoft/dede_es5a/issues/157) Asignada a Alonso
 - Issue [#158](https://github.com/Arquisoft/dede_es5a/issues/158) Asignada a Sofía
 - Issue [#159](https://github.com/Arquisoft/dede_es5a/issues/159) Asignada a Alonso
+- Issue [#160](https://github.com/Arquisoft/dede_es5a/issues/160) Asignada a María
 
 ## **Tareas anteriores**:
 - Issue [#108](https://github.com/Arquisoft/dede_es5a/issues/108) completado
