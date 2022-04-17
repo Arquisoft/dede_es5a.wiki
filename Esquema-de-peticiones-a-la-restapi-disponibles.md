@@ -21,7 +21,14 @@
 - PUT: */users/update/id*  Actualiza el usuario cuyo id se pasa
 - DELETE: */users/delete/id* - Borra el usuario de id en cuestión 
 - GET: */users/logout* - Usuario sale de sesión
-- POST: */users/login* - El usuario inicia sesión
+
+### Distribution centers
+- GET: */distributioncenters* - Lista de centro de distribución completa
+- GET: */distributioncenters/location* - Lista de centros de distribución junto con un mapa geolocalizándolos
+- GET: */distributioncenters/id* - Centro de distribución cuyo id es el pasado en la url
+- POST: */distributioncenters/add* - Añade el centro de distribución pasado en el cuerpo
+- PUT: */distributioncenters/update/id*  Actualiza el centro de distribución cuyo id se pasa
+- DELETE: */distributioncenters/delete/id* - Borra el centro de distribución de id en cuestión 
 
 
 
