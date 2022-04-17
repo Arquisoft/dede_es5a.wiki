@@ -1,7 +1,7 @@
 # Bienvenido a la wiki del grupo 5a de ASW
 En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisiones tomadas en cada reunión. También es interesante acudir al aparatado [**Discussions**](https://github.com/Arquisoft/dede_es5a/discussions) donde discutimos información relativa al proyecto y también tomamos algunas decisiones. Asimismo, este último apartado nos permite hacer preguntas sobre problemas generales.
 
-Integrantes:
+👥 Integrantes:
 - Gaspar Pisa  
 - Sofía Yiyu Qiu  
 - María Urrutia  
@@ -9,7 +9,7 @@ Integrantes:
 - Alonso Álvarez  
 
 ## Contenido
-### Actas de reuniones
+### 🧾 Actas de reuniones  
 * [Primera reunión (07/02/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-07022022)
 * [Segunda reunión (14/02/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-14022022)
 * [Tercera reunión (21/02/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-21022022)
@@ -21,10 +21,10 @@ Integrantes:
 * [Novena reunión (04/04/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-04042022)
 * [Décima reunión (12/04/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-12042022)
 
-### Enlaces
+### 👨‍🔬 Enlaces
 * [Páginas interesantes](https://github.com/Arquisoft/dede_es5a/wiki/Enlaces)
 
-### Apuntes de clase
+### 📒 Apuntes de clase
 * [Clase 2](https://github.com/Arquisoft/dede_es5a/wiki/Lab-10-02)
 * [Clase 3](https://github.com/Arquisoft/dede_es5a/wiki/Lab-17-02)
 * [Entrega 3](https://github.com/Arquisoft/dede_es5a/wiki/Lab-07-04)
