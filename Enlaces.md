@@ -19,6 +19,7 @@
 
 ## Mapbox
 🗺️ [Mapas dinámicos](https://docs.mapbox.com/mapbox-gl-js/example/add-a-marker/)
+✏️ [Diseñador de mapas estáticos](https://docs.mapbox.com/playground/static/)
 
 ## Arc42
 :book: [Documentación](https://docs.arc42.org/home/)
