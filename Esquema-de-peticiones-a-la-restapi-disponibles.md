@@ -24,7 +24,7 @@
 
 ### 🏭 Distribution centers (En breves disponibles) 😄 
 - GET: */distributioncenters* - Lista de centro de distribución completa
-- GET: */distributioncenters/location* - Lista de centros de distribución junto con un mapa geolocalizándolos
+- GET: */distributioncenters/map* - Imagen de la geolocalización de los centros de distribución en un mapa estático
 - GET: */distributioncenters/id* - Centro de distribución cuyo id es el pasado en la url
 - POST: */distributioncenters/add* - Añade el centro de distribución pasado en el cuerpo
 - PUT: */distributioncenters/update/id*  Actualiza el centro de distribución cuyo id se pasa
