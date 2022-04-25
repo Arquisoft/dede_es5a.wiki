@@ -354,3 +354,4 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Preparar la presentación
 - Quedar antes para comentar lo que haya en la presentación
 - Demo
+- Sesión del carrito
