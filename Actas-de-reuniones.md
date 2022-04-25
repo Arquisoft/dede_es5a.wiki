@@ -320,3 +320,37 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 
 ## **Decisiones tomadas**:  
 - Crear un formato de estilo de la página que pase unas pruebas de accesibilidad
+
+# **Fecha**: (25/04/2022)
+
+## **Participantes**:   
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+- Gaspar Pisa
+
+## **Tareas**:
+- Issue [#109](https://github.com/Arquisoft/dede_es5a/issues/109) Asignada a Gaspar y Sofía
+- Issue [#131](https://github.com/Arquisoft/dede_es5a/issues/131) Asignada a Sofía
+- Issue [#154](https://github.com/Arquisoft/dede_es5a/issues/154) Asignada a Diego
+- Issue [#157](https://github.com/Arquisoft/dede_es5a/issues/157) Asignada a Alonso
+- Issue [#159](https://github.com/Arquisoft/dede_es5a/issues/159) Asignada a Alonso
+- Issue [#160](https://github.com/Arquisoft/dede_es5a/issues/160) Asignada a María
+- Issue [#162](https://github.com/Arquisoft/dede_es5a/issues/162) Asignada a Diego
+- Issue [#170](https://github.com/Arquisoft/dede_es5a/issues/170) Asignada a Sofía
+
+## **Tareas anteriores**:
+- Issue [#154](https://github.com/Arquisoft/dede_es5a/issues/154) completado
+- Issue [#156](https://github.com/Arquisoft/dede_es5a/issues/156) completado
+- Issue [#160](https://github.com/Arquisoft/dede_es5a/issues/160) completado
+- Issue [#168](https://github.com/Arquisoft/dede_es5a/issues/168) completado
+
+## **Decisiones tomadas**:  
+- Hacer los tests de aceptación
+- Hacer los tests de carga
+- Una vez acabados los issues que están, si da tiempo, hacer más de opcionales.
+- Hasta el lunes o el martes que viene para codear.
+- Preparar la presentación
+- Quedar antes para comentar lo que haya en la presentación
+- Demo
