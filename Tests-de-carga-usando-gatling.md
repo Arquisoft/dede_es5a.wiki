@@ -14,7 +14,7 @@ Se observa en los resultados que somos capaces de responder al 77% de las petici
 # 2️⃣ P2: 50 usuarios por segundo durante 60 segundos. 
 ## El usuario visualiza los productos y realiza una compra de varios productos
 
-En este caso de prueba los resultados son aún mejores ya que l porcentaje de peticiones por debajo de 800ms se incrementa al 87%.
+En este caso de prueba los resultados son aún mejores ya que el porcentaje de peticiones por debajo de 800ms se incrementa al 87%.
 
 ![image](https://user-images.githubusercontent.com/79643267/165987624-f26e2392-7ce2-4b07-a318-0969bc57f339.png)
 
