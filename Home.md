@@ -31,5 +31,5 @@ En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisi
 * [Entrega 3](https://github.com/Arquisoft/dede_es5a/wiki/Lab-07-04)
 
 ### ✅ Testing
-* [Tests de carga con gatling]()
+* [Tests de carga con gatling](https://github.com/Arquisoft/dede_es5a/wiki/Tests-de-carga-usando-gatling)
 * [Tests de accesibilidad]()
