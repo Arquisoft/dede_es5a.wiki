@@ -380,5 +380,5 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Issue [#173](https://github.com/Arquisoft/dede_es5a/issues/173) completado
 
 ## **Decisiones tomadas**:  
-- Reunión mañana 6 de mayo, a las 8. Hacer la release final.
-- Presentación y demo el miércoles.
+- Reunión mañana 3 de mayo, a las 8. Hacer la release final.
+- Presentación y demo el miércoles 4.
