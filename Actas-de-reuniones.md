@@ -356,7 +356,7 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Demo
 - Sesión del carrito
 
-# **Fecha**: (05/02/2022)
+# **Fecha**: (02/05/2022)
 
 ## **Participantes**:   
 - Sofía Yiyu Qiu  
