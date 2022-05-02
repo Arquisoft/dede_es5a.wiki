@@ -355,3 +355,30 @@ Issue [#52](https://github.com/Arquisoft/dede_es5a/issues/52#issue-1148276068) c
 - Quedar antes para comentar lo que haya en la presentación
 - Demo
 - Sesión del carrito
+
+# **Fecha**: (05/02/2022)
+
+## **Participantes**:   
+- Sofía Yiyu Qiu  
+- María Urrutia  
+- Diego González  
+- Alonso Álvarez  
+- Gaspar Pisa
+
+## **Tareas**:
+
+
+## **Tareas anteriores**:
+
+- Issue [#154](https://github.com/Arquisoft/dede_es5a/issues/154) completado
+- Issue [#155](https://github.com/Arquisoft/dede_es5a/issues/155) completado
+- Issue [#156](https://github.com/Arquisoft/dede_es5a/issues/156) completado
+- Issue [#157](https://github.com/Arquisoft/dede_es5a/issues/157) completado
+- Issue [#158](https://github.com/Arquisoft/dede_es5a/issues/158) completado
+- Issue [#160](https://github.com/Arquisoft/dede_es5a/issues/160) completado
+- Issue [#162](https://github.com/Arquisoft/dede_es5a/issues/162) completado
+- Issue [#173](https://github.com/Arquisoft/dede_es5a/issues/173) completado
+
+## **Decisiones tomadas**:  
+- Reunión mañana 6 de mayo, a las 8. Hacer la release final.
+- Presentación y demo el miércoles.
