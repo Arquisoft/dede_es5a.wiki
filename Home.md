@@ -21,6 +21,7 @@ En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisi
 * [Novena reunión (04/04/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-04042022)
 * [Décima reunión (12/04/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-12042022)
 * [Undécima reunión (25/04/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-25042022)
+* [Duodécima reunión (02/05/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-02052022)
 
 ### 👨‍🔬 Enlaces
 * [Páginas interesantes](https://github.com/Arquisoft/dede_es5a/wiki/Enlaces)
