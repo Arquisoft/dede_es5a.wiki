@@ -1,4 +1,6 @@
 * Dividir backend y frontend
+# 17/02/2022
+
 * Definir "producto"
 * Ver arquitecturas MERN
 * Mongo es una buena opción de BBDD
@@ -14,6 +16,18 @@
 * Postman (Para probar peticiones)
 * restapi
 
+# 17/02/2022
+
+## Recomendaciones  
+* En una presentación final, es mejor tener datos reales("Pepe Álvarez") que tener datos aleatorios ("1234", "persona1", etc).
+* Hay [ejemplos de interacciones entre React y Solid](https://github.com/pglez82/solid-react-example) en el GitHub del profesor Pablo.  
+* Añadir productos -> Consultar [Ej3 Renderización condicional](https://codesandbox.io/s/3-renderizacion-condicional-9wn0j)
+* Trabajar con los procesos asíncronos -> Consultar [Ej5 Peticiones utilizando librería axios](https://codesandbox.io/s/5-axios-uvow4?file=/public/index.html)
+* [Curso Bootcamp Fullstack](https://fullstackopen.com/es/about)
+* Más ejercicios para practicar -> Consultar aquí: [ES](https://arquisoft.github.io/slides/course2122/labs/ES.ASW.PL03.pdf), [EN](https://arquisoft.github.io/slides/course2122/labs/EN.ASW.PL03.pdf) 
+
+# 03/03/2022
+
 * Revisar dependencias (package.json)
 * Ver npm install -g (global) y -d (developer)
 * MUI para los componentes de interfaz (A decidir)
@@ -22,9 +36,10 @@
 * Revisar las versiones
 * BBDD Atlas usuario y constraseña con variables de entorno [(Secrets Github)](https://docs.github.com/es/actions/security-guides/encrypted-secrets)
 
+# 7/04/2022
+
 - Cambiar despliegue Heroku al .yml
 - Investigar el módulo api-mocks que puede estar bien para las pruebas unitarias
-
 
 Presentación
 - Mapa de navegación está muy cuadrado
