@@ -2,7 +2,9 @@
 Hemos realizado diversas pruebas de carga con el objetivo de comprobar cómo respondería la página web ante situaciones en las que muchos usuarios estuviesen conectados e interactuando con el sistema. Los ficheros con el resultado bonito 😄 están compartidos a través de OneDrive pulsando [aquí](https://unioviedo-my.sharepoint.com/:f:/g/personal/uo276406_uniovi_es/EkCXQVjQnNdMt-FqwBNl_f4BhyS21BhiR2sz96vGwSBphg?e=5N8ORW).
 También están disponibles online 😉 :
 - [P1](https://uo276406.github.io/ArquisocksLoadTests/p1-20220429155339720/)
+- [P1 (sobre heroku)](https://uo276406.github.io/ArquisocksLoadTests/p1-20220504154331953/)
 - [P2](https://uo276406.github.io/ArquisocksLoadTests/p2-20220429163850305/)
+- [P2 (sobre heroku)](https://uo276406.github.io/ArquisocksLoadTests/p2-20220504160234344)
 
 # 1️⃣ P1: 2 usuarios por segundo durante 60 segundos. 
 ## El usuario visualiza los productos y visita varias veces la página de inicio de sesión sin llegar a iniciar sesión como tal.
