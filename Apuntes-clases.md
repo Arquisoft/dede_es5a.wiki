@@ -1,4 +1,4 @@
-# 17/02/2022
+# 10/02/2022
 
 * Definir "producto"
 * Ver arquitecturas MERN
