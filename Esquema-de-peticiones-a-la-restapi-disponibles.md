@@ -22,7 +22,7 @@
 - DELETE: */users/delete/id* - Borra el usuario de id en cuestión 
 - GET: */users/logout* - Usuario sale de sesión
 
-### 🏭 Distribution centers (En pull request) 🤔  
+### 🏭 Distribution centers (En proceso...) 🤔  
 - GET: */distributioncenters* - Lista de centro de distribución completa
 - GET: */distributioncenters/map* - Imagen de la geolocalización de los centros de distribución en un mapa estático
 - GET: */distributioncenters/id* - Centro de distribución cuyo id es el pasado en la url
