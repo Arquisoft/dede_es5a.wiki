@@ -1,3 +1,19 @@
+* Dividir backend y frontend
+* Definir "producto"
+* Ver arquitecturas MERN
+* Mongo es una buena opción de BBDD
+* Hacer un diagrama de secuencia cada uno
+
+### Frontend
+* React
+* Crear objetos (Productos) de pega
+* webapp
+
+### Backend
+* Node.js
+* Postman (Para probar peticiones)
+* restapi
+
 * Revisar dependencias (package.json)
 * Ver npm install -g (global) y -d (developer)
 * MUI para los componentes de interfaz (A decidir)
