@@ -24,13 +24,11 @@ En este apartado de **Wiki** se pueden ver los actas de las reuniones con decisi
 * [Duodécima reunión (02/05/2022)](https://github.com/Arquisoft/dede_es5a/wiki/Actas-de-reuniones#fecha-02052022)
 
 ### 👨‍🔬 Enlaces
-* [Páginas interesantes](https://github.com/Arquisoft/dede_es5a/wiki/Enlaces)
+* [Páginas interesantes](https://github.com/Arquisoft/dede_es5a/wiki/Material-did%C3%A1ctico-%F0%9F%93%93)
 
 ### 📒 Apuntes de clase
-* [Clase 2](https://github.com/Arquisoft/dede_es5a/wiki/Lab-10-02)
-* [Clase 3](https://github.com/Arquisoft/dede_es5a/wiki/Lab-17-02)
-* [Entrega 3](https://github.com/Arquisoft/dede_es5a/wiki/Lab-07-04)
+* [Apuntes](https://github.com/Arquisoft/dede_es5a/wiki/Apuntes-clases)
 
 ### ✅ Testing
-* [Tests de carga con gatling](https://github.com/Arquisoft/dede_es5a/wiki/Tests-de-carga-usando-gatling)
-* [Tests de accesibilidad]()
+* [Tests de carga con gatling](https://github.com/Arquisoft/dede_es5a/wiki/Tests-de-carga-con-gatling-%F0%9F%98%AE%E2%80%8D%F0%9F%92%A8)
+* [Tests de accesibilidad](https://github.com/Arquisoft/dede_es5a/wiki/Test-de-accesibilidad-con-Achecker-%F0%9F%87%AA%F0%9F%87%BA)
