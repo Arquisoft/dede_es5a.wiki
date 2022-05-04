@@ -6,19 +6,19 @@
 * Mongo es una buena opción de BBDD
 * Hacer un diagrama de secuencia cada uno
 
-### Frontend
+Frontend
 * React
 * Crear objetos (Productos) de pega
 * webapp
 
-### Backend
+Backend
 * Node.js
 * Postman (Para probar peticiones)
 * restapi
 
 # 17/02/2022
 
-## Recomendaciones  
+Recomendaciones  
 * En una presentación final, es mejor tener datos reales("Pepe Álvarez") que tener datos aleatorios ("1234", "persona1", etc).
 * Hay [ejemplos de interacciones entre React y Solid](https://github.com/pglez82/solid-react-example) en el GitHub del profesor Pablo.  
 * Añadir productos -> Consultar [Ej3 Renderización condicional](https://codesandbox.io/s/3-renderizacion-condicional-9wn0j)
