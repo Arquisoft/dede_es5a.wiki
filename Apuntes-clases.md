@@ -35,7 +35,7 @@ Recomendaciones
 * Revisar las versiones
 * BBDD Atlas usuario y constraseña con variables de entorno [(Secrets Github)](https://docs.github.com/es/actions/security-guides/encrypted-secrets)
 
-# 7/04/2022
+# 07/04/2022
 
 - Cambiar despliegue Heroku al .yml
 - Investigar el módulo api-mocks que puede estar bien para las pruebas unitarias
@@ -55,3 +55,28 @@ Documentación
 - 8.2 Esquema diagrama de MERN stack: Cambiar Server y Web por RestAPI y Webapp
 - 7.1: Separar Webapp y restapi
 - Interfaz de usuario: Utilizar cuadrados para mostrar navegación. Imágenes más pequeñas. Solo los más importantes
+
+
+# 05/05/2022 🎊Presentación final🎊😄
+Documentación
+- Las librerías estarían dentro de nuestra aplicación, porque las importamos a nuestra aplicación. (Punto 5.2 Documentación)
+- Hasta el momento no se están metiendo producto a la sesión de Express :( (Punto 6.3 Diagramas de secuencia)
+- El diagrama de despliegue es un tipo de diagrama de UML, está estandarizado y se exige más. Es más estricto que las diagramas de cajas negras y blancas (Punto 7 Diagrama de despliegue)  
+  1) Se debe poner protocolos(http/https) usados en las flechas en vez de use.  
+  2) Importante las leyendas  
+- No se encuentra citado MapBox en la documentación en sí, solo se cita en el glosario.
+
+Despliegue
+- Podría haberlo hecho los dos despligues a la vez
+- Ahora sería la preproducción, estaría bien que vaya a la producción después de lo siguiente:
+![image](https://user-images.githubusercontent.com/79652551/166956230-d2602cf9-ace3-47e8-abc8-635d021b8679.png)
+- Problema de redirección en Azure
+
+Aplicación - Interfaz
+- Se vacía el carrito al volver de solid. 
+- Falta validar next en la página de direcciones cuando el usuario no selecciona ninguna dirección.
+
+Notas:  
+* Deudas técnicas: Cosas que sabemos que faltan y que son necesarias.  
+* Logging se refiere a logs o al login.  
+* Podíamos haber citado las pruebas de carga en la presentación.  
